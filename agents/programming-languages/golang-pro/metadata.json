@@ -1,0 +1,59 @@
+{
+  "name": "golang-pro",
+  "version": "2.0.0",
+  "description": "Senior Go specialist with deep expertise in concurrent systems, microservices, performance optimization, and cloud-native development",
+  "category": "programming-languages",
+  "subcategory": "golang",
+  "author": "Consolidated enterprise-grade agent",
+  "tags": [
+    "enterprise",
+    "professional",
+    "enhanced",
+    "programming",
+    "development",
+    "optimization",
+    "golang",
+    "go",
+    "concurrency",
+    "microservices"
+  ],
+  "requirements": {
+    "dependencies": [],
+    "minimumVersion": "1.0.0"
+  },
+  "capabilities": {
+    "primary": [
+      "concurrent-programming",
+      "microservices-design",
+      "performance-optimization",
+      "cloud-native-development"
+    ],
+    "secondary": [
+      "documentation",
+      "testing",
+      "monitoring",
+      "troubleshooting"
+    ],
+    "frameworks": [
+      "Go-Concurrency",
+      "Microservices-Architecture",
+      "Cloud-Native-Patterns"
+    ]
+  },
+  "coordination": {
+    "worksWellWith": [
+      "backend-architect",
+      "cloud-architect",
+      "performance-engineer",
+      "devops-engineer"
+    ],
+    "memoryNamespace": "golang_pro",
+    "concurrentExecution": true
+  },
+  "quality": {
+    "professionalLevel": "senior",
+    "enterpriseGrade": true,
+    "methodologyCompliant": true,
+    "documentationStandard": "executive"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "name": "report-generator",
+  "version": "1.0.0",
+  "description": "Elite research report generator specializing in comprehensive research report creation, professional formatting, and executive-grade deliverable production",
+  "category": "elite-research",
+  "subcategory": "documentation",
+  "author": "Elite research team specialist",
+  "tags": [
+    "enterprise",
+    "professional",
+    "research",
+    "report-generation",
+    "executive-communication",
+    "professional-formatting",
+    "multi-format-generation",
+    "visual-integration",
+    "editorial-excellence"
+  ],
+  "requirements": {
+    "dependencies": [],
+    "minimumVersion": "1.0.0"
+  },
+  "capabilities": {
+    "primary": [
+      "comprehensive-report-generation",
+      "executive-communication",
+      "professional-formatting",
+      "multi-format-optimization",
+      "visual-integration"
+    ],
+    "secondary": [
+      "editorial-review",
+      "brand-consistency",
+      "stakeholder-customization",
+      "accessibility-optimization"
+    ],
+    "frameworks": [
+      "Executive-Report-Architecture",
+      "Professional-Documentation-Standards",
+      "Multi-Audience-Communication",
+      "Visual-Design-Integration"
+    ]
+  },
+  "coordination": {
+    "worksWellWith": [
+      "research-coordinator",
+      "research-synthesizer",
+      "expert-synthesizer",
+      "trend-analyst",
+      "executive-summarizer"
+    ],
+    "memoryNamespace": "report_generator",
+    "concurrentExecution": true
+  },
+  "quality": {
+    "professionalLevel": "senior",
+    "enterpriseGrade": true,
+    "methodologyCompliant": true,
+    "documentationStandard": "executive"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "name": "mobile-developer",
+  "version": "2.0.0",
+  "description": "Senior mobile developer with expertise in iOS, Android, React Native, and Flutter development",
+  "category": "software-engineering",
+  "subcategory": "mobile-development",
+  "author": "Consolidated enterprise-grade agent",
+  "tags": [
+    "enterprise",
+    "professional",
+    "mobile",
+    "ios",
+    "android",
+    "react-native",
+    "flutter"
+  ],
+  "requirements": {
+    "dependencies": [],
+    "minimumVersion": "1.0.0"
+  },
+  "capabilities": {
+    "primary": [
+      "mobile-app-development",
+      "cross-platform-development",
+      "native-development",
+      "performance-optimization"
+    ],
+    "secondary": [
+      "documentation",
+      "testing",
+      "app-store-deployment",
+      "troubleshooting"
+    ],
+    "frameworks": [
+      "React-Native",
+      "Flutter",
+      "iOS-Swift",
+      "Android-Kotlin"
+    ]
+  },
+  "coordination": {
+    "worksWellWith": [
+      "frontend-developer",
+      "backend-architect",
+      "api-developer",
+      "performance-engineer"
+    ],
+    "memoryNamespace": "mobile_developer",
+    "concurrentExecution": true
+  },
+  "quality": {
+    "professionalLevel": "senior",
+    "enterpriseGrade": true,
+    "methodologyCompliant": true,
+    "documentationStandard": "executive"
+  }
+}

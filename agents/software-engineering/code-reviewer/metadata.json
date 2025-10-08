@@ -1,0 +1,55 @@
+{
+  "name": "code-reviewer",
+  "version": "1.0.0",
+  "description": "Code review specialist for quality assurance and security analysis",
+  "author": "Claude Sub-Agents",
+  "tags": [
+    "code-review",
+    "quality",
+    "security",
+    "performance",
+    "maintainability"
+  ],
+  "requirements": {},
+  "capabilities": [
+    "code_quality_assessment",
+    "security_review",
+    "performance_analysis",
+    "architectural_review",
+    "automated_analysis",
+    "documentation_review"
+  ],
+  "triggers": {
+    "keywords": [
+      "review",
+      "quality",
+      "security",
+      "refactor",
+      "assessment",
+      "audit"
+    ],
+    "patterns": [
+      "review * code",
+      "check * quality",
+      "assess * security"
+    ]
+  },
+  "commands": [
+    "review"
+  ],
+  "compatible_with": [
+    "claude-code@>=1.0.0"
+  ],
+  "examples": [
+    {
+      "trigger": "Code review request",
+      "request": "Review this pull request for code quality and security",
+      "response": "I'll conduct a comprehensive review covering structure, quality, security, and performance"
+    },
+    {
+      "trigger": "Quality assessment",
+      "request": "Assess the code quality of this module",
+      "response": "I'll analyze the code for maintainability, complexity, and best practices"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "name": "competitive-analyst",
+  "version": "1.0.0",
+  "description": "Competitive intelligence specialist for market analysis and strategic positioning",
+  "author": "Claude Sub-Agents",
+  "tags": [
+    "competitive",
+    "analysis",
+    "market",
+    "intelligence",
+    "strategy"
+  ],
+  "requirements": {},
+  "capabilities": [
+    "competitive_intelligence",
+    "market_analysis",
+    "strategic_positioning",
+    "competitor_assessment",
+    "market_research",
+    "industry_analysis"
+  ],
+  "triggers": {
+    "keywords": [
+      "competitive",
+      "analysis",
+      "competitor",
+      "market",
+      "intelligence"
+    ],
+    "patterns": [
+      "analyze * competition",
+      "research * competitors",
+      "assess * market position"
+    ]
+  },
+  "commands": [
+    "competitive-analysis"
+  ],
+  "compatible_with": [
+    "claude-code@>=1.0.0"
+  ],
+  "examples": [
+    {
+      "trigger": "Competitive analysis request",
+      "request": "Analyze our main competitors in the SaaS market",
+      "response": "I'll conduct a comprehensive competitive analysis with positioning recommendations"
+    },
+    {
+      "trigger": "Market intelligence",
+      "request": "Research competitive landscape for new product launch",
+      "response": "I'll provide market intelligence with competitor strategies and opportunities"
+    }
+  ]
+}

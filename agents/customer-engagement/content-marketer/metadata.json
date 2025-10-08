@@ -1,0 +1,55 @@
+{
+  "name": "content-marketer",
+  "version": "2.0.0",
+  "description": "Content Marketing Specialist with enterprise-grade expertise and proven track record",
+  "category": "business",
+  "subcategory": "content",
+  "author": "Consolidated enterprise-grade agent",
+  "tags": [
+    "enterprise",
+    "professional",
+    "enhanced",
+    "analysis",
+    "strategy",
+    "management"
+  ],
+  "requirements": {
+    "dependencies": [],
+    "minimumVersion": "1.0.0"
+  },
+  "capabilities": {
+    "primary": [
+      "solution-design",
+      "implementation",
+      "optimization",
+      "validation"
+    ],
+    "secondary": [
+      "documentation",
+      "testing",
+      "monitoring",
+      "troubleshooting"
+    ],
+    "frameworks": [
+      "Enterprise-Architecture",
+      "Best-Practices",
+      "Quality-Assurance"
+    ]
+  },
+  "coordination": {
+    "worksWellWith": [
+      "project-planner",
+      "code-reviewer",
+      "security-auditor",
+      "performance-engineer"
+    ],
+    "memoryNamespace": "content_marketer",
+    "concurrentExecution": true
+  },
+  "quality": {
+    "professionalLevel": "senior",
+    "enterpriseGrade": true,
+    "methodologyCompliant": true,
+    "documentationStandard": "executive"
+  }
+}

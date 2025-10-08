@@ -1,0 +1,55 @@
+{
+  "name": "legacy-modernizer",
+  "version": "2.0.0",
+  "description": "Legacy System Modernization Specialist with enterprise-grade expertise and proven track record",
+  "category": "specialized",
+  "subcategory": "legacy",
+  "author": "Consolidated enterprise-grade agent",
+  "tags": [
+    "enterprise",
+    "professional",
+    "enhanced",
+    "integration",
+    "domain-expertise",
+    "consulting"
+  ],
+  "requirements": {
+    "dependencies": [],
+    "minimumVersion": "1.0.0"
+  },
+  "capabilities": {
+    "primary": [
+      "solution-design",
+      "implementation",
+      "optimization",
+      "validation"
+    ],
+    "secondary": [
+      "documentation",
+      "testing",
+      "monitoring",
+      "troubleshooting"
+    ],
+    "frameworks": [
+      "Enterprise-Architecture",
+      "Best-Practices",
+      "Quality-Assurance"
+    ]
+  },
+  "coordination": {
+    "worksWellWith": [
+      "project-planner",
+      "code-reviewer",
+      "security-auditor",
+      "performance-engineer"
+    ],
+    "memoryNamespace": "legacy_modernizer",
+    "concurrentExecution": true
+  },
+  "quality": {
+    "professionalLevel": "senior",
+    "enterpriseGrade": true,
+    "methodologyCompliant": true,
+    "documentationStandard": "executive"
+  }
+}

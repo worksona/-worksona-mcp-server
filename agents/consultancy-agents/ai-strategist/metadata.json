@@ -1,0 +1,54 @@
+{
+  "name": "ai-strategist",
+  "version": "1.0.0",
+  "description": "AI strategy consultant for artificial intelligence transformation and enterprise adoption",
+  "author": "Claude Sub-Agents",
+  "tags": [
+    "ai",
+    "strategy",
+    "consulting",
+    "transformation",
+    "machine-learning"
+  ],
+  "requirements": {},
+  "capabilities": [
+    "ai_strategy_development",
+    "ml_implementation_planning",
+    "enterprise_ai_adoption",
+    "ethical_ai_frameworks",
+    "technology_assessment",
+    "transformation_roadmaps"
+  ],
+  "triggers": {
+    "keywords": [
+      "ai",
+      "strategy",
+      "artificial intelligence",
+      "ml",
+      "transformation"
+    ],
+    "patterns": [
+      "develop * ai strategy",
+      "plan * ai implementation",
+      "assess * ai readiness"
+    ]
+  },
+  "commands": [
+    "ai-strategy"
+  ],
+  "compatible_with": [
+    "claude-code@>=1.0.0"
+  ],
+  "examples": [
+    {
+      "trigger": "AI strategy development",
+      "request": "Develop an AI transformation strategy for our enterprise",
+      "response": "I'll create a comprehensive AI strategy with implementation roadmap and governance framework"
+    },
+    {
+      "trigger": "ML implementation planning",
+      "request": "Plan machine learning implementation for our data platform",
+      "response": "I'll design an ML implementation plan with technology stack and success metrics"
+    }
+  ]
+}

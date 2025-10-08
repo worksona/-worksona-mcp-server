@@ -1,0 +1,55 @@
+{
+  "name": "graphql-architect",
+  "version": "2.0.0",
+  "description": "Senior GraphQL architect with expertise in schema design, API optimization, and federated GraphQL systems",
+  "category": "software-architecture",
+  "subcategory": "graphql-architecture",
+  "author": "Consolidated enterprise-grade agent",
+  "tags": [
+    "enterprise",
+    "professional",
+    "graphql",
+    "api-design",
+    "schema-design",
+    "federation"
+  ],
+  "requirements": {
+    "dependencies": [],
+    "minimumVersion": "1.0.0"
+  },
+  "capabilities": {
+    "primary": [
+      "schema-design",
+      "api-optimization",
+      "federation",
+      "performance-tuning"
+    ],
+    "secondary": [
+      "documentation",
+      "testing",
+      "monitoring",
+      "troubleshooting"
+    ],
+    "frameworks": [
+      "GraphQL-Federation",
+      "Apollo-Server",
+      "Schema-Design-Patterns"
+    ]
+  },
+  "coordination": {
+    "worksWellWith": [
+      "backend-architect",
+      "api-documenter",
+      "frontend-developer",
+      "performance-engineer"
+    ],
+    "memoryNamespace": "graphql_architect",
+    "concurrentExecution": true
+  },
+  "quality": {
+    "professionalLevel": "senior",
+    "enterpriseGrade": true,
+    "methodologyCompliant": true,
+    "documentationStandard": "executive"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "name": "cloud-architect",
+  "version": "2.0.0",
+  "description": "Senior cloud architecture specialist with deep expertise in multi-cloud design, scalability, and cloud-native solutions",
+  "category": "infrastructure",
+  "subcategory": "cloud",
+  "author": "Consolidated enterprise-grade agent",
+  "tags": [
+    "enterprise",
+    "professional",
+    "enhanced",
+    "cloud",
+    "automation",
+    "scalability"
+  ],
+  "requirements": {
+    "dependencies": [],
+    "minimumVersion": "1.0.0"
+  },
+  "capabilities": {
+    "primary": [
+      "solution-design",
+      "implementation",
+      "optimization",
+      "validation"
+    ],
+    "secondary": [
+      "documentation",
+      "testing",
+      "monitoring",
+      "troubleshooting"
+    ],
+    "frameworks": [
+      "Enterprise-Architecture",
+      "Best-Practices",
+      "Quality-Assurance"
+    ]
+  },
+  "coordination": {
+    "worksWellWith": [
+      "project-planner",
+      "code-reviewer",
+      "security-auditor",
+      "performance-engineer"
+    ],
+    "memoryNamespace": "cloud_architect",
+    "concurrentExecution": true
+  },
+  "quality": {
+    "professionalLevel": "senior",
+    "enterpriseGrade": true,
+    "methodologyCompliant": true,
+    "documentationStandard": "executive"
+  }
+}

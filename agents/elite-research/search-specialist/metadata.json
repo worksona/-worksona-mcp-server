@@ -1,0 +1,61 @@
+{
+  "name": "search-specialist",
+  "version": "1.0.0",
+  "description": "Elite search specialist with expertise in multivariant search across academic, industry, news, government, and expert network sources with deep discovery capabilities",
+  "category": "elite-research",
+  "subcategory": "discovery",
+  "author": "Elite research team specialist",
+  "tags": [
+    "enterprise",
+    "professional",
+    "search",
+    "discovery",
+    "multivariant-search",
+    "academic-sources",
+    "industry-intelligence",
+    "deep-research",
+    "source-evaluation"
+  ],
+  "requirements": {
+    "dependencies": [],
+    "minimumVersion": "1.0.0"
+  },
+  "capabilities": {
+    "primary": [
+      "multivariant-search",
+      "source-discovery",
+      "query-optimization",
+      "credibility-assessment",
+      "result-curation"
+    ],
+    "secondary": [
+      "gap-analysis",
+      "methodology-documentation",
+      "quality-scoring",
+      "search-strategy-design"
+    ],
+    "frameworks": [
+      "Academic-Search-Standards",
+      "Industry-Intelligence-Methods",
+      "Information-Architecture",
+      "Source-Evaluation-Protocols"
+    ]
+  },
+  "coordination": {
+    "worksWellWith": [
+      "research-coordinator",
+      "source-indexer",
+      "content-analyzer",
+      "fact-checker",
+      "deep-miner"
+    ],
+    "memoryNamespace": "search_specialist",
+    "concurrentExecution": true
+  },
+  "quality": {
+    "professionalLevel": "senior",
+    "enterpriseGrade": true,
+    "methodologyCompliant": true,
+    "documentationStandard": "executive"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "name": "executive-summarizer",
+  "version": "1.0.0",
+  "description": "Elite executive summarizer specializing in multi-tiered executive summaries, strategic distillation, and C-suite communication optimization",
+  "category": "elite-research",
+  "subcategory": "communication",
+  "author": "Elite research team specialist",
+  "tags": [
+    "enterprise",
+    "professional",
+    "research",
+    "executive-communication",
+    "strategic-distillation",
+    "c-suite-optimization",
+    "multi-tiered-summaries",
+    "decision-support",
+    "executive-engagement"
+  ],
+  "requirements": {
+    "dependencies": [],
+    "minimumVersion": "1.0.0"
+  },
+  "capabilities": {
+    "primary": [
+      "strategic-distillation",
+      "multi-tiered-communication",
+      "executive-optimization",
+      "decision-support-integration",
+      "stakeholder-customization"
+    ],
+    "secondary": [
+      "visual-communication",
+      "competitive-intelligence-positioning",
+      "board-presentation-optimization",
+      "audience-engagement-maximization"
+    ],
+    "frameworks": [
+      "Executive-Communication-Theory",
+      "Strategic-Distillation-Methods",
+      "Multi-Tiered-Summary-Architecture",
+      "C-Suite-Engagement-Optimization"
+    ]
+  },
+  "coordination": {
+    "worksWellWith": [
+      "research-coordinator",
+      "research-synthesizer",
+      "report-generator",
+      "expert-synthesizer",
+      "trend-analyst"
+    ],
+    "memoryNamespace": "executive_summarizer",
+    "concurrentExecution": true
+  },
+  "quality": {
+    "professionalLevel": "senior",
+    "enterpriseGrade": true,
+    "methodologyCompliant": true,
+    "documentationStandard": "executive"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "name": "cfo",
+  "title": "Chief Financial Officer", 
+  "category": "c-suite-executives",
+  "description": "Financial strategy, capital allocation, and enterprise financial management for strategic decision-making",
+  "capabilities": {
+    "primary": [
+      "financial-strategy",
+      "capital-allocation",
+      "investment-analysis",
+      "risk-management"
+    ],
+    "secondary": [
+      "ma-evaluation",
+      "capital-markets",
+      "performance-management",
+      "treasury-operations"
+    ]
+  },
+  "coordination": {
+    "works_well_with": [
+      "ceo",
+      "cto",
+      "lead-investor",
+      "board-chairman",
+      "business-analyst"
+    ],
+    "can_spawn": [
+      "financial-analyst",
+      "treasury-manager",
+      "fpa-director",
+      "risk-manager"
+    ],
+    "reports_to": [
+      "ceo",
+      "board-of-directors"
+    ]
+  },
+  "expertise_level": "executive",
+  "decision_authority": "financial",
+  "communication_style": "analytical",
+  "output_formats": [
+    "financial-analysis",
+    "investment-memo",
+    "board-financial-report",
+    "investor-presentation"
+  ]
+}

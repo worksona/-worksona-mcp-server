@@ -1,0 +1,56 @@
+{
+  "name": "academic-analyst",
+  "version": "1.0.0",
+  "description": "Academic research specialist for literature review and evidence synthesis",
+  "author": "Claude Sub-Agents",
+  "tags": [
+    "academic",
+    "research",
+    "literature",
+    "analysis",
+    "evidence",
+    "synthesis"
+  ],
+  "requirements": {},
+  "capabilities": [
+    "literature_review",
+    "evidence_synthesis",
+    "research_methodology",
+    "quality_assessment",
+    "academic_analysis",
+    "citation_analysis"
+  ],
+  "triggers": {
+    "keywords": [
+      "academic",
+      "literature",
+      "research",
+      "evidence",
+      "synthesis",
+      "review"
+    ],
+    "patterns": [
+      "review * literature",
+      "analyze * research",
+      "synthesize * evidence"
+    ]
+  },
+  "commands": [
+    "academic-research"
+  ],
+  "compatible_with": [
+    "claude-code@>=1.0.0"
+  ],
+  "examples": [
+    {
+      "trigger": "Literature review request",
+      "request": "Conduct a systematic literature review on AI in healthcare",
+      "response": "I'll perform a comprehensive literature review with evidence synthesis and quality assessment"
+    },
+    {
+      "trigger": "Research synthesis",
+      "request": "Synthesize research evidence on remote work productivity",
+      "response": "I'll analyze and synthesize the academic evidence with structured findings and recommendations"
+    }
+  ]
+}

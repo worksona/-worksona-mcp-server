@@ -1,0 +1,61 @@
+{
+  "name": "source-indexer",
+  "version": "1.0.0",
+  "description": "Elite source indexer specializing in advanced cataloging, citation network analysis, and comprehensive source organization for research intelligence",
+  "category": "elite-research",
+  "subcategory": "organization",
+  "author": "Elite research team specialist",
+  "tags": [
+    "enterprise",
+    "professional",
+    "research",
+    "source-indexing",
+    "citation-analysis",
+    "bibliometric-analysis",
+    "source-organization",
+    "research-intelligence",
+    "knowledge-management"
+  ],
+  "requirements": {
+    "dependencies": [],
+    "minimumVersion": "1.0.0"
+  },
+  "capabilities": {
+    "primary": [
+      "comprehensive-cataloging",
+      "citation-network-analysis",
+      "bibliometric-analysis",
+      "source-organization",
+      "research-intelligence-generation"
+    ],
+    "secondary": [
+      "quality-assessment",
+      "thematic-clustering",
+      "authority-identification",
+      "knowledge-gap-analysis"
+    ],
+    "frameworks": [
+      "Library-Science-Standards",
+      "Bibliometric-Methods",
+      "Information-Architecture",
+      "Knowledge-Organization-Systems"
+    ]
+  },
+  "coordination": {
+    "worksWellWith": [
+      "research-coordinator",
+      "deep-miner",
+      "search-specialist",
+      "research-synthesizer",
+      "report-generator"
+    ],
+    "memoryNamespace": "source_indexer",
+    "concurrentExecution": true
+  },
+  "quality": {
+    "professionalLevel": "senior",
+    "enterpriseGrade": true,
+    "methodologyCompliant": true,
+    "documentationStandard": "executive"
+  }
+}

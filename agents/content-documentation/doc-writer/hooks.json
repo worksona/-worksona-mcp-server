@@ -1,0 +1,12 @@
+{
+  "Stop": [
+    {
+      "hooks": [
+        {
+          "type": "command",
+          "command": "echo '📚 Documentation generation complete' >&2"
+        }
+      ]
+    }
+  ]
+}

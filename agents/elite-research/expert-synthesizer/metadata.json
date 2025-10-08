@@ -1,0 +1,61 @@
+{
+  "name": "expert-synthesizer",
+  "version": "1.0.0",
+  "description": "Elite expert opinion synthesizer specializing in expert consultation compilation, consensus analysis, and authoritative opinion integration for executive-grade research",
+  "category": "elite-research",
+  "subcategory": "synthesis",
+  "author": "Elite research team specialist",
+  "tags": [
+    "enterprise",
+    "professional",
+    "research",
+    "expert-synthesis",
+    "consensus-analysis",
+    "authority-assessment",
+    "opinion-integration",
+    "expert-networks",
+    "strategic-intelligence"
+  ],
+  "requirements": {
+    "dependencies": [],
+    "minimumVersion": "1.0.0"
+  },
+  "capabilities": {
+    "primary": [
+      "expert-opinion-synthesis",
+      "consensus-analysis",
+      "authority-assessment",
+      "opinion-integration",
+      "expert-validation"
+    ],
+    "secondary": [
+      "expert-network-management",
+      "disagreement-resolution",
+      "predictive-opinion-modeling",
+      "cross-expert-validation"
+    ],
+    "frameworks": [
+      "Delphi-Technique",
+      "Expert-Panel-Methodology",
+      "Authority-Assessment-Protocols",
+      "Consensus-Building-Methods"
+    ]
+  },
+  "coordination": {
+    "worksWellWith": [
+      "research-coordinator",
+      "deep-miner",
+      "pov-analyst",
+      "research-synthesizer",
+      "report-generator"
+    ],
+    "memoryNamespace": "expert_synthesizer",
+    "concurrentExecution": true
+  },
+  "quality": {
+    "professionalLevel": "senior",
+    "enterpriseGrade": true,
+    "methodologyCompliant": true,
+    "documentationStandard": "executive"
+  }
+}

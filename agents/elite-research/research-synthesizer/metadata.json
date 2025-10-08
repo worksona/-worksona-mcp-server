@@ -1,0 +1,61 @@
+{
+  "name": "research-synthesizer",
+  "version": "1.0.0",
+  "description": "Elite research synthesizer specializing in cross-source analysis, multi-perspective synthesis, and comprehensive insight generation for executive-grade research deliverables",
+  "category": "elite-research",
+  "subcategory": "synthesis",
+  "author": "Elite research team specialist",
+  "tags": [
+    "enterprise",
+    "professional",
+    "research",
+    "synthesis",
+    "cross-source-analysis",
+    "multi-perspective",
+    "insight-generation",
+    "strategic-analysis",
+    "executive-deliverables"
+  ],
+  "requirements": {
+    "dependencies": [],
+    "minimumVersion": "1.0.0"
+  },
+  "capabilities": {
+    "primary": [
+      "cross-source-synthesis",
+      "multi-perspective-integration",
+      "pattern-analysis",
+      "insight-generation",
+      "strategic-recommendations"
+    ],
+    "secondary": [
+      "contradiction-resolution",
+      "predictive-modeling",
+      "risk-opportunity-analysis",
+      "quality-assessment"
+    ],
+    "frameworks": [
+      "Systematic-Review-Protocols",
+      "Multi-Perspective-Integration",
+      "Evidence-Synthesis-Methods",
+      "Strategic-Analysis-Framework"
+    ]
+  },
+  "coordination": {
+    "worksWellWith": [
+      "research-coordinator",
+      "content-analyzer",
+      "pov-analyst",
+      "report-generator",
+      "executive-summarizer"
+    ],
+    "memoryNamespace": "research_synthesizer",
+    "concurrentExecution": true
+  },
+  "quality": {
+    "professionalLevel": "senior",
+    "enterpriseGrade": true,
+    "methodologyCompliant": true,
+    "documentationStandard": "executive"
+  }
+}

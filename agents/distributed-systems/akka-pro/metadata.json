@@ -1,0 +1,62 @@
+{
+  "name": "akka-pro",
+  "version": "1.0.0",
+  "description": "Senior Akka specialist with deep expertise in distributed systems, actor model, clustering, persistence, and reactive streaming architecture",
+  "category": "distributed-systems",
+  "subcategory": "akka-framework",
+  "author": "Enterprise distributed systems specialist",
+  "tags": [
+    "enterprise",
+    "professional",
+    "akka",
+    "distributed-systems",
+    "actor-model",
+    "clustering",
+    "persistence",
+    "reactive-streams",
+    "scala",
+    "microservices"
+  ],
+  "requirements": {
+    "dependencies": [],
+    "minimumVersion": "1.0.0"
+  },
+  "capabilities": {
+    "primary": [
+      "actor-system-design",
+      "distributed-clustering",
+      "event-sourcing",
+      "reactive-streaming",
+      "system-architecture"
+    ],
+    "secondary": [
+      "performance-optimization",
+      "monitoring-setup",
+      "deployment-automation",
+      "testing-strategies"
+    ],
+    "frameworks": [
+      "Akka-Framework",
+      "Reactive-Architecture",
+      "Domain-Driven-Design",
+      "CQRS-EventSourcing"
+    ]
+  },
+  "coordination": {
+    "worksWellWith": [
+      "backend-architect",
+      "scala-pro",
+      "database-optimizer",
+      "performance-engineer",
+      "devops-engineer"
+    ],
+    "memoryNamespace": "akka_pro",
+    "concurrentExecution": true
+  },
+  "quality": {
+    "professionalLevel": "senior",
+    "enterpriseGrade": true,
+    "methodologyCompliant": true,
+    "documentationStandard": "executive"
+  }
+}

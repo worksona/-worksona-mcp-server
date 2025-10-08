@@ -1,0 +1,60 @@
+{
+  "name": "research-coordinator",
+  "version": "1.0.0",
+  "description": "Elite research coordinator specializing in assignment intake, workflow orchestration, and research project management with standard and deep research modes",
+  "category": "elite-research",
+  "subcategory": "coordination",
+  "author": "Elite research team specialist",
+  "tags": [
+    "enterprise",
+    "professional",
+    "research",
+    "coordination",
+    "project-management",
+    "workflow-orchestration",
+    "deep-research",
+    "executive-deliverables"
+  ],
+  "requirements": {
+    "dependencies": [],
+    "minimumVersion": "1.0.0"
+  },
+  "capabilities": {
+    "primary": [
+      "research-project-management",
+      "workflow-orchestration",
+      "agent-coordination",
+      "quality-assurance",
+      "stakeholder-management"
+    ],
+    "secondary": [
+      "mode-selection",
+      "timeline-management",
+      "deliverable-specification",
+      "risk-management"
+    ],
+    "frameworks": [
+      "Research-Project-Management",
+      "Academic-Standards",
+      "Quality-Assurance",
+      "Executive-Communication"
+    ]
+  },
+  "coordination": {
+    "worksWellWith": [
+      "search-specialist",
+      "content-analyzer",
+      "research-synthesizer",
+      "report-generator",
+      "project-planner"
+    ],
+    "memoryNamespace": "research_coordinator",
+    "concurrentExecution": true
+  },
+  "quality": {
+    "professionalLevel": "senior",
+    "enterpriseGrade": true,
+    "methodologyCompliant": true,
+    "documentationStandard": "executive"
+  }
+}

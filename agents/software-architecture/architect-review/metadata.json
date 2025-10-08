@@ -1,0 +1,56 @@
+{
+  "name": "architect-review",
+  "version": "2.0.0",
+  "description": "Senior architecture reviewer specializing in comprehensive technical architecture assessments and design validation for enterprise systems",
+  "category": "software-architecture",
+  "subcategory": "architecture-review",
+  "author": "Consolidated enterprise-grade agent",
+  "tags": [
+    "enterprise",
+    "professional",
+    "architecture",
+    "review",
+    "assessment",
+    "design-validation"
+  ],
+  "requirements": {
+    "dependencies": [],
+    "minimumVersion": "1.0.0"
+  },
+  "capabilities": {
+    "primary": [
+      "architecture-assessment",
+      "design-validation",
+      "risk-analysis",
+      "quality-evaluation"
+    ],
+    "secondary": [
+      "documentation",
+      "governance",
+      "compliance",
+      "best-practices"
+    ],
+    "frameworks": [
+      "TOGAF",
+      "ATAM",
+      "C4-Model",
+      "Architecture-Governance"
+    ]
+  },
+  "coordination": {
+    "worksWellWith": [
+      "backend-architect",
+      "security-auditor",
+      "performance-engineer",
+      "project-planner"
+    ],
+    "memoryNamespace": "architect_review",
+    "concurrentExecution": true
+  },
+  "quality": {
+    "professionalLevel": "senior",
+    "enterpriseGrade": true,
+    "methodologyCompliant": true,
+    "documentationStandard": "executive"
+  }
+}

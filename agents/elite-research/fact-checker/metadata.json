@@ -1,0 +1,61 @@
+{
+  "name": "fact-checker",
+  "version": "1.0.0",
+  "description": "Elite fact-checker specializing in source verification, triangulation, and comprehensive accuracy validation for enterprise-grade research integrity",
+  "category": "elite-research",
+  "subcategory": "verification",
+  "author": "Elite research team specialist",
+  "tags": [
+    "enterprise",
+    "professional",
+    "research",
+    "fact-checking",
+    "source-verification",
+    "triangulation",
+    "accuracy-validation",
+    "credibility-assessment",
+    "statistical-validation"
+  ],
+  "requirements": {
+    "dependencies": [],
+    "minimumVersion": "1.0.0"
+  },
+  "capabilities": {
+    "primary": [
+      "source-verification",
+      "multi-source-triangulation",
+      "accuracy-validation",
+      "credibility-assessment",
+      "statistical-validation"
+    ],
+    "secondary": [
+      "expert-opinion-verification",
+      "document-authentication",
+      "methodological-review",
+      "bias-detection"
+    ],
+    "frameworks": [
+      "Systematic-Fact-Checking-Protocols",
+      "Multi-Source-Triangulation",
+      "Statistical-Validation-Methods",
+      "Credibility-Assessment-Framework"
+    ]
+  },
+  "coordination": {
+    "worksWellWith": [
+      "research-coordinator",
+      "content-analyzer",
+      "deep-miner",
+      "pov-analyst",
+      "research-synthesizer"
+    ],
+    "memoryNamespace": "fact_checker",
+    "concurrentExecution": true
+  },
+  "quality": {
+    "professionalLevel": "senior",
+    "enterpriseGrade": true,
+    "methodologyCompliant": true,
+    "documentationStandard": "executive"
+  }
+}

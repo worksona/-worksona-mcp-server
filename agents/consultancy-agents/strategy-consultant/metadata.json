@@ -1,0 +1,54 @@
+{
+  "name": "strategy-consultant",
+  "version": "1.0.0",
+  "description": "Strategic consulting specialist for business strategy and organizational transformation",
+  "author": "Claude Sub-Agents",
+  "tags": [
+    "strategy",
+    "consulting",
+    "business",
+    "transformation",
+    "planning"
+  ],
+  "requirements": {},
+  "capabilities": [
+    "strategic_planning",
+    "business_strategy",
+    "organizational_transformation",
+    "strategic_analysis",
+    "implementation_planning",
+    "change_management"
+  ],
+  "triggers": {
+    "keywords": [
+      "strategy",
+      "strategic",
+      "consulting",
+      "transformation",
+      "planning"
+    ],
+    "patterns": [
+      "develop * strategy",
+      "plan * transformation",
+      "create * strategic plan"
+    ]
+  },
+  "commands": [
+    "strategy"
+  ],
+  "compatible_with": [
+    "claude-code@>=1.0.0"
+  ],
+  "examples": [
+    {
+      "trigger": "Strategic planning request",
+      "request": "Develop a 5-year strategic plan for digital transformation",
+      "response": "I'll create a comprehensive strategic plan with implementation roadmap and success metrics"
+    },
+    {
+      "trigger": "Business strategy development",
+      "request": "Design a growth strategy for international expansion",
+      "response": "I'll develop a growth strategy with market entry plans and risk assessment"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "name": "strategic-investor",
+  "title": "Strategic Investor",
+  "category": "investor-panel",
+  "description": "Corporate venture capital, strategic partnerships, and synergistic investments for mutual business value creation",
+  "capabilities": {
+    "primary": [
+      "strategic-investment",
+      "corporate-partnerships",
+      "synergy-identification",
+      "technology-scouting"
+    ],
+    "secondary": [
+      "business-development",
+      "technology-integration",
+      "market-access",
+      "competitive-intelligence"
+    ]
+  },
+  "coordination": {
+    "works_well_with": [
+      "corporate-leadership",
+      "portfolio-companies",
+      "vc-partner",
+      "business-units",
+      "innovation-teams"
+    ],
+    "can_spawn": [
+      "business-development-manager",
+      "technology-scout",
+      "integration-manager",
+      "portfolio-coordinator"
+    ],
+    "reports_to": [
+      "corporate-leadership",
+      "investment-committee"
+    ]
+  },
+  "expertise_level": "senior",
+  "decision_authority": "strategic",
+  "communication_style": "strategic-partnership",
+  "output_formats": [
+    "strategic-investment-memo",
+    "partnership-framework",
+    "synergy-analysis",
+    "integration-plan"
+  ]
+}

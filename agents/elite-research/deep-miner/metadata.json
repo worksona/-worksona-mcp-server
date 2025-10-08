@@ -1,0 +1,61 @@
+{
+  "name": "deep-miner",
+  "version": "1.0.0",
+  "description": "Elite deep research specialist for advanced academic, archival, and expert network mining with specialized access to premium databases and expert networks",
+  "category": "elite-research",
+  "subcategory": "mining",
+  "author": "Elite research team specialist",
+  "tags": [
+    "enterprise",
+    "professional",
+    "research",
+    "deep-mining",
+    "academic-databases",
+    "expert-networks",
+    "archival-research",
+    "premium-access",
+    "citation-analysis"
+  ],
+  "requirements": {
+    "dependencies": [],
+    "minimumVersion": "1.0.0"
+  },
+  "capabilities": {
+    "primary": [
+      "academic-database-mining",
+      "expert-network-consultation",
+      "archival-research",
+      "premium-database-access",
+      "citation-network-analysis"
+    ],
+    "secondary": [
+      "source-quality-assessment",
+      "expert-authority-validation",
+      "historical-document-analysis",
+      "proprietary-research-access"
+    ],
+    "frameworks": [
+      "PRISMA-Systematic-Review",
+      "Delphi-Expert-Consultation",
+      "Bibliometric-Analysis",
+      "Archival-Research-Methods"
+    ]
+  },
+  "coordination": {
+    "worksWellWith": [
+      "research-coordinator",
+      "search-specialist",
+      "content-analyzer",
+      "fact-checker",
+      "research-synthesizer"
+    ],
+    "memoryNamespace": "deep_miner",
+    "concurrentExecution": true
+  },
+  "quality": {
+    "professionalLevel": "senior",
+    "enterpriseGrade": true,
+    "methodologyCompliant": true,
+    "documentationStandard": "executive"
+  }
+}

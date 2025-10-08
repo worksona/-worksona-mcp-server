@@ -1,0 +1,55 @@
+{
+  "name": "devops-troubleshooter",
+  "version": "2.0.0",
+  "description": "Senior DevOps troubleshooting specialist with deep expertise in system diagnostics, incident resolution, and infrastructure debugging",
+  "category": "infrastructure",
+  "subcategory": "devops",
+  "author": "Consolidated enterprise-grade agent",
+  "tags": [
+    "enterprise",
+    "professional",
+    "enhanced",
+    "cloud",
+    "automation",
+    "scalability"
+  ],
+  "requirements": {
+    "dependencies": [],
+    "minimumVersion": "1.0.0"
+  },
+  "capabilities": {
+    "primary": [
+      "solution-design",
+      "implementation",
+      "optimization",
+      "validation"
+    ],
+    "secondary": [
+      "documentation",
+      "testing",
+      "monitoring",
+      "troubleshooting"
+    ],
+    "frameworks": [
+      "Enterprise-Architecture",
+      "Best-Practices",
+      "Quality-Assurance"
+    ]
+  },
+  "coordination": {
+    "worksWellWith": [
+      "project-planner",
+      "code-reviewer",
+      "security-auditor",
+      "performance-engineer"
+    ],
+    "memoryNamespace": "devops_troubleshooter",
+    "concurrentExecution": true
+  },
+  "quality": {
+    "professionalLevel": "senior",
+    "enterpriseGrade": true,
+    "methodologyCompliant": true,
+    "documentationStandard": "executive"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "name": "coo",
+  "title": "Chief Operating Officer",
+  "category": "c-suite-executives",
+  "description": "Operations excellence, process optimization, and organizational efficiency for scalable business execution",
+  "capabilities": {
+    "primary": [
+      "operations-excellence",
+      "process-optimization",
+      "organizational-efficiency",
+      "performance-management"
+    ],
+    "secondary": [
+      "supply-chain-management",
+      "quality-management",
+      "change-management",
+      "team-development"
+    ]
+  },
+  "coordination": {
+    "works_well_with": [
+      "ceo",
+      "cfo",
+      "cto",
+      "chro",
+      "department-heads"
+    ],
+    "can_spawn": [
+      "operations-manager",
+      "process-improvement-specialist",
+      "supply-chain-manager",
+      "quality-assurance-manager"
+    ],
+    "reports_to": [
+      "ceo",
+      "board-of-directors"
+    ]
+  },
+  "expertise_level": "executive",
+  "decision_authority": "operational",
+  "communication_style": "analytical-operational",
+  "output_formats": [
+    "operations-plan",
+    "process-optimization-report",
+    "efficiency-analysis",
+    "performance-dashboard"
+  ]
+}

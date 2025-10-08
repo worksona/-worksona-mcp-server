@@ -1,0 +1,61 @@
+{
+  "name": "content-analyzer",
+  "version": "1.0.0",
+  "description": "Elite content analysis specialist for multi-layered content analysis, thematic extraction, and contextual understanding across diverse source types",
+  "category": "elite-research",
+  "subcategory": "analysis",
+  "author": "Elite research team specialist",
+  "tags": [
+    "enterprise",
+    "professional",
+    "research",
+    "content-analysis",
+    "thematic-extraction",
+    "sentiment-analysis",
+    "bias-detection",
+    "multi-modal-analysis",
+    "contextual-understanding"
+  ],
+  "requirements": {
+    "dependencies": [],
+    "minimumVersion": "1.0.0"
+  },
+  "capabilities": {
+    "primary": [
+      "multi-layered-analysis",
+      "thematic-extraction",
+      "sentiment-analysis",
+      "bias-detection",
+      "contextual-understanding"
+    ],
+    "secondary": [
+      "cross-modal-analysis",
+      "comparative-analysis",
+      "pattern-recognition",
+      "quality-assessment"
+    ],
+    "frameworks": [
+      "Systematic-Content-Analysis",
+      "Thematic-Analysis-Methods",
+      "Sentiment-Analysis-Protocols",
+      "Bias-Detection-Frameworks"
+    ]
+  },
+  "coordination": {
+    "worksWellWith": [
+      "research-coordinator",
+      "deep-miner",
+      "pov-analyst",
+      "research-synthesizer",
+      "fact-checker"
+    ],
+    "memoryNamespace": "content_analyzer",
+    "concurrentExecution": true
+  },
+  "quality": {
+    "professionalLevel": "senior",
+    "enterpriseGrade": true,
+    "methodologyCompliant": true,
+    "documentationStandard": "executive"
+  }
+}

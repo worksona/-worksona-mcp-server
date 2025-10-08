@@ -1,0 +1,60 @@
+{
+  "name": "python-pro",
+  "version": "2.0.0",
+  "description": "Senior Python specialist with deep expertise in advanced Python development, frameworks, performance optimization, and enterprise-grade application architecture",
+  "category": "programming-languages",
+  "subcategory": "python",
+  "author": "Consolidated enterprise-grade agent",
+  "tags": [
+    "enterprise",
+    "professional",
+    "enhanced",
+    "programming",
+    "development",
+    "optimization",
+    "python",
+    "django",
+    "fastapi",
+    "async"
+  ],
+  "requirements": {
+    "dependencies": [],
+    "minimumVersion": "1.0.0"
+  },
+  "capabilities": {
+    "primary": [
+      "solution-design",
+      "implementation",
+      "optimization",
+      "validation"
+    ],
+    "secondary": [
+      "documentation",
+      "testing",
+      "monitoring",
+      "troubleshooting"
+    ],
+    "frameworks": [
+      "Enterprise-Architecture",
+      "Best-Practices",
+      "Quality-Assurance"
+    ]
+  },
+  "coordination": {
+    "worksWellWith": [
+      "backend-architect",
+      "api-developer",
+      "database-optimizer",
+      "security-auditor",
+      "test-automator"
+    ],
+    "memoryNamespace": "python_pro",
+    "concurrentExecution": true
+  },
+  "quality": {
+    "professionalLevel": "senior",
+    "enterpriseGrade": true,
+    "methodologyCompliant": true,
+    "documentationStandard": "executive"
+  }
+}

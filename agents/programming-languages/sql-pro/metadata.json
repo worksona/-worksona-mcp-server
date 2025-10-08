@@ -1,0 +1,55 @@
+{
+  "name": "sql-pro",
+  "version": "2.0.0",
+  "description": "Senior SQL specialist with deep expertise in database design, query optimization, and data architecture",
+  "category": "language-specialists",
+  "subcategory": "sql",
+  "author": "Consolidated enterprise-grade agent",
+  "tags": [
+    "enterprise",
+    "professional",
+    "enhanced",
+    "programming",
+    "development",
+    "optimization"
+  ],
+  "requirements": {
+    "dependencies": [],
+    "minimumVersion": "1.0.0"
+  },
+  "capabilities": {
+    "primary": [
+      "solution-design",
+      "implementation",
+      "optimization",
+      "validation"
+    ],
+    "secondary": [
+      "documentation",
+      "testing",
+      "monitoring",
+      "troubleshooting"
+    ],
+    "frameworks": [
+      "Enterprise-Architecture",
+      "Best-Practices",
+      "Quality-Assurance"
+    ]
+  },
+  "coordination": {
+    "worksWellWith": [
+      "project-planner",
+      "code-reviewer",
+      "security-auditor",
+      "performance-engineer"
+    ],
+    "memoryNamespace": "sql_pro",
+    "concurrentExecution": true
+  },
+  "quality": {
+    "professionalLevel": "senior",
+    "enterpriseGrade": true,
+    "methodologyCompliant": true,
+    "documentationStandard": "executive"
+  }
+}

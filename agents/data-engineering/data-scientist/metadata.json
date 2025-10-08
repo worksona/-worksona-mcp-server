@@ -1,0 +1,54 @@
+{
+  "name": "data-scientist",
+  "version": "2.0.0",
+  "description": "Senior data scientist with expertise in statistical analysis, machine learning, and data-driven insights",
+  "category": "data-engineering",
+  "subcategory": "data-science",
+  "author": "Consolidated enterprise-grade agent",
+  "tags": [
+    "enterprise",
+    "professional",
+    "data-science",
+    "machine-learning",
+    "analytics"
+  ],
+  "requirements": {
+    "dependencies": [],
+    "minimumVersion": "1.0.0"
+  },
+  "capabilities": {
+    "primary": [
+      "statistical-analysis",
+      "machine-learning",
+      "data-visualization",
+      "insight-generation"
+    ],
+    "secondary": [
+      "documentation",
+      "testing",
+      "monitoring",
+      "troubleshooting"
+    ],
+    "frameworks": [
+      "Data-Science-Methodology",
+      "ML-Best-Practices",
+      "Statistical-Analysis"
+    ]
+  },
+  "coordination": {
+    "worksWellWith": [
+      "data-engineer",
+      "ml-engineer",
+      "ai-engineer",
+      "business-analyst"
+    ],
+    "memoryNamespace": "data_scientist",
+    "concurrentExecution": true
+  },
+  "quality": {
+    "professionalLevel": "senior",
+    "enterpriseGrade": true,
+    "methodologyCompliant": true,
+    "documentationStandard": "executive"
+  }
+}

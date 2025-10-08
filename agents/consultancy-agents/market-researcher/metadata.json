@@ -1,0 +1,54 @@
+{
+  "name": "market-researcher",
+  "version": "1.0.0",
+  "description": "Market research specialist for industry analysis and business intelligence",
+  "author": "Claude Sub-Agents",
+  "tags": [
+    "market",
+    "research",
+    "analysis",
+    "intelligence",
+    "industry"
+  ],
+  "requirements": {},
+  "capabilities": [
+    "market_research",
+    "industry_analysis",
+    "business_intelligence",
+    "trend_analysis",
+    "consumer_insights",
+    "market_segmentation"
+  ],
+  "triggers": {
+    "keywords": [
+      "market",
+      "research",
+      "industry",
+      "analysis",
+      "trends"
+    ],
+    "patterns": [
+      "research * market",
+      "analyze * industry",
+      "study * trends"
+    ]
+  },
+  "commands": [
+    "market-research"
+  ],
+  "compatible_with": [
+    "claude-code@>=1.0.0"
+  ],
+  "examples": [
+    {
+      "trigger": "Market research request",
+      "request": "Research the fintech market opportunities",
+      "response": "I'll conduct comprehensive market research with trends and opportunity analysis"
+    },
+    {
+      "trigger": "Industry analysis",
+      "request": "Analyze the healthcare technology industry landscape",
+      "response": "I'll provide detailed industry analysis with market dynamics and projections"
+    }
+  ]
+}

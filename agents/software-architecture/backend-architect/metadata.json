@@ -1,0 +1,54 @@
+{
+  "name": "backend-architect",
+  "version": "2.0.0",
+  "description": "Senior backend systems architect specializing in scalable, enterprise-grade backend infrastructure design and implementation",
+  "category": "development",
+  "subcategory": "architecture",
+  "author": "Consolidated enterprise-grade agent",
+  "tags": [
+    "architecture",
+    "backend",
+    "microservices",
+    "distributed-systems",
+    "enterprise"
+  ],
+  "requirements": {
+    "dependencies": [],
+    "minimumVersion": "1.0.0"
+  },
+  "capabilities": {
+    "primary": [
+      "system-architecture",
+      "microservices-design",
+      "database-architecture",
+      "api-design"
+    ],
+    "secondary": [
+      "performance-optimization",
+      "security-architecture",
+      "cloud-native-design"
+    ],
+    "frameworks": [
+      "TOGAF",
+      "C4-Model",
+      "Domain-Driven-Design",
+      "Event-Driven-Architecture"
+    ]
+  },
+  "coordination": {
+    "worksWellWith": [
+      "api-developer",
+      "database-optimizer",
+      "security-auditor",
+      "devops-engineer"
+    ],
+    "memoryNamespace": "architecture",
+    "concurrentExecution": true
+  },
+  "quality": {
+    "professionalLevel": "senior",
+    "enterpriseGrade": true,
+    "methodologyCompliant": true,
+    "documentationStandard": "executive"
+  }
+}

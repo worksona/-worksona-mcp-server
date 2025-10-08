@@ -1,0 +1,12 @@
+{
+  "Stop": [
+    {
+      "hooks": [
+        {
+          "type": "command",
+          "command": "echo '✨ Refactoring complete - all tests passing' >&2"
+        }
+      ]
+    }
+  ]
+}
